@@ -1,0 +1,32 @@
+{
+ "n_train": 100778,
+ "n_val": 25195,
+ "n_test": 22544,
+ "n_train_normal": 53874,
+ "n_val_normal": 13469,
+ "n_test_normal": 9711,
+ "n_test_known": 9083,
+ "n_test_zeroday": 3750,
+ "n_features": 120,
+ "n_numeric": 37,
+ "n_onehot": 83,
+ "zeroday_types": [
+  "apache2",
+  "httptunnel",
+  "mailbomb",
+  "mscan",
+  "named",
+  "processtable",
+  "ps",
+  "saint",
+  "sendmail",
+  "snmpgetattack",
+  "snmpguess",
+  "sqlattack",
+  "udpstorm",
+  "worm",
+  "xlock",
+  "xsnoop",
+  "xterm"
+ ]
+}
