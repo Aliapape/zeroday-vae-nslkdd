@@ -1,0 +1,7 @@
+{
+ "vae_parameters": 147480,
+ "ms_per_record_single": 0.07507595150013913,
+ "records_per_s_batch1024": 97579.51823502366,
+ "threads": 1,
+ "cpu": "Model name:                              Intel(R) Xeon(R) Processor @ 2.30GHz"
+}

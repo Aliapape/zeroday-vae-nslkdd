@@ -1,0 +1,6 @@
+snmpgetattack 178 identical to a normal TEST record: 0.303  to a normal TRAIN record: 0.152
+snmpguess 331 identical to a normal TEST record: 0.000  to a normal TRAIN record: 0.000
+mailbomb 293 identical to a normal TEST record: 0.000  to a normal TRAIN record: 0.000
+processtable 685 identical to a normal TEST record: 0.000  to a normal TRAIN record: 0.000
+apache2 737 identical to a normal TEST record: 0.000  to a normal TRAIN record: 0.000
+mscan 996 identical to a normal TEST record: 0.000  to a normal TRAIN record: 0.000
